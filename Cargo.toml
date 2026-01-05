@@ -33,7 +33,7 @@ default = ["mimalloc"]
 protoc = [ "datafusion-substrait/protoc" ]
 
 [dependencies]
-tokio = { version = "1.24", features = ["macros", "rt", "rt-multi-thread", "sync"] }
+tokio = { version = "1.28", features = ["macros", "rt", "rt-multi-thread", "sync"] }
 rand = "0.8"
 pyo3 = { version = "0.18.1", features = ["extension-module", "abi3", "abi3-py37"] }
 datafusion = { git = "https://github.com/tustvold/arrow-datafusion.git", rev = "a821ba71f8fcfda3d7c29bcd2bfa85b73b312888", features = ["pyarrow", "avro"] }
@@ -48,7 +48,7 @@ uuid = { version = "1.2", features = ["v4"] }
 mimalloc = { version = "0.1", optional = true, default-features = false }
 async-trait = "0.1"
 futures = "0.3"
-object_store = { version = "0.5.3", features = ["aws", "gcp", "azure"] }
+object_store = { version = "0.7.0", features = ["aws", "gcp", "azure"] }
 parking_lot = "0.12"
 regex-syntax = "0.6.28"
 syn = "2.0.11"
